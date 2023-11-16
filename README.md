@@ -69,3 +69,6 @@ This initial script, as developed within Assist-IoT project, was provided by Raf
 
 For any inquiries or issues related to this script, please contact Andreas Sakellaropoulos at asakellaropoulos@iit.demokritos.gr.
 
+## License
+
+This script is released under the Apache 2.0 License. See the [LICENSE](LICENSE.md) file for more details.
