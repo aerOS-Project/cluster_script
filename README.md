@@ -22,8 +22,8 @@ To utilize this script:
 ### SERVER Installation
 
 Requires input for:
-- **Cluster Name**: Name of the Kubernetes cluster.
-- **Cluster ID**: Numeric identifier for the cluster.
+- **Cluster Name**: Name of the Kubernetes cluster. (essential for cilium clustermesh)
+- **Cluster ID**: Numeric identifier for the cluster. (essential for cilium clustermesh)
 - **Pod Subnet (Pod CIDR)**: Subnet for pod networking.
 - **Service Subnet (Service IP)**: Subnet for service networking.
 
@@ -65,7 +65,7 @@ For more detailed information about each component and their role in Kubernetes,
 
 
 ## Credits
-This initial script, as developed within Assist-IoT project, was provided by Rafa (UPV). Updates, enhancements and adaptations to aerOS needs were made by  Vasilis Pitsilis and Andreas Sakellaropoulos. 
+This initial script, as developed within Assist-IoT project, was provided by Rafael Vaño Garcia (UPV). Updates, enhancements and adaptations to aerOS needs were made by  Vasilis Pitsilis and Andreas Sakellaropoulos. 
 
 For any inquiries or issues related to this script, please contact Andreas Sakellaropoulos at asakellaropoulos@iit.demokritos.gr.
 
