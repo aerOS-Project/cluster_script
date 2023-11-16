@@ -71,4 +71,4 @@ For any inquiries or issues related to this script, please contact Andreas Sakel
 
 ## License
 
-This script is released under the Apache 2.0 License. See the [LICENSE](LICENSE.md) file for more details.
+This script is released under the Apache 2.0 License. See the [LICENSE](LICENSE) file for more details.
