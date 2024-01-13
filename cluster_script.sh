@@ -79,7 +79,7 @@ apiVersion: kubeadm.k8s.io/v1beta3
 kind: ClusterConfiguration
 apiServer:
   extraArgs:
-    service-node-port-range: 80-32767
+    service-node-port-range: 30000-32767
 networking:
   serviceSubnet: "$SERVICE_IP"
   podSubnet: "$POD_CIDR" 
